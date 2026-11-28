@@ -1,4 +1,7 @@
 
+## Notificação
+A letra da música eu estava deixando em `src/main/resources/Construção-Chicho Buarque.txt`, como o repositório é público eu removi mas qualquer texto poder ser colocado no arquivo. 
+
 ## A ideia do projeto
 
 O projeto separa duas responsabilidades:
