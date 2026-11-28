@@ -1,0 +1,2 @@
+Primeira linha do arquivo de teste
+Segunda linha com acentuação: canção, ação
